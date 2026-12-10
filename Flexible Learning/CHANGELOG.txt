@@ -1,5 +1,9 @@
 CHANGELOG
 =========
+v1.3.04
+-------
+Fixed Surprise Me button link on Browse Units
+
 v1.3.03
 -------
 Improved checking in browse unit details page
